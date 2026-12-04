@@ -20,6 +20,13 @@ python -m backtest.frozen --preset cash momentum strict etf
 
 要改变入场阈值、退出规则或持股上限，请使用回测器。随仓库提供的合成库可检验程序逻辑；使用自己的获授权行情后，可以回放真实证券。数据库按交易日区分归属、信号和成交，经营证据另存统计期与公开日。
 
+单独体验看板可运行 `python board/server.py`。要建立自己的看板，可编辑示例自选清单、交易日历和行情 CSV，再运行以下命令。收盘行情采集与 Codex 插件安装步骤见[看盘说明](board/README.md)。
+
+```sh
+python board/collect.py --watchlist board/examples/watchlist.csv --calendar board/examples/calendar.csv --quotes board/examples/quotes.csv --output ../my-board
+python board/server.py --project ../my-board
+```
+
 ## 研究问题与原始结果
 
 从 100 万元模拟本金起步，全部方案沿用相同的股票核心仓、红利低波 ETF 和普跌减半规则。研究覆盖 **2022-08-01 至 2026-09-30**，共 1,012 个成交日，另有一条期初估值。下表是全账户扣除模型费用后的结果。

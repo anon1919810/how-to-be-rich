@@ -1,0 +1,212 @@
+{
+  "as_of": "2025-02-19",
+  "previous_date": "2025-02-18",
+  "expected_date": "2025-02-19",
+  "quote_updated": "2025-02-19T17:00:00+08:00",
+  "quote_source": "人工构造的虚构数据",
+  "return_basis": "股票与ETF按当日行情前收参考价计算，除权日可与上一日实际收盘不同。指数按相邻收盘点位计算。",
+  "coverage": {
+    "available": 3,
+    "total": 4,
+    "benchmarks_available": 2,
+    "benchmarks_total": 2
+  },
+  "account": {
+    "strategy": "虚构组合",
+    "status": "已结算",
+    "first_session": "2025-02-18",
+    "last_valuation": "2025-02-19",
+    "settled_sessions": 2,
+    "positions_count": 4,
+    "equity_yuan": 10060.0,
+    "cash_yuan": 3900.0,
+    "day_return": 0.003992015968063978,
+    "total_return": 0.006000000000000005,
+    "previous_date": "2025-02-18"
+  },
+  "plan": {
+    "period": "2025-01-31",
+    "valid_from": "2025-02-18",
+    "signal_day": "2025-02-19",
+    "next_session": "2025-02-20",
+    "scale": 0.9,
+    "target_weight": 0.68,
+    "cash_weight": 0.31999999999999995,
+    "day_return": 0.004824999999999989,
+    "satellite_status": "演示已启用",
+    "satellite_signal_day": "2025-02-18",
+    "satellite_valid_from": "2025-02-19"
+  },
+  "members": [
+    {
+      "code": "DEMO-A",
+      "name": "示例甲号",
+      "industry": "样本工业 / 样本卫星",
+      "kind": "股票",
+      "roles": [
+        "核心",
+        "卫星",
+        "持仓"
+      ],
+      "target_weight": 0.32,
+      "actual_weight": 0.3081510934393638,
+      "market_value_yuan": 3100,
+      "close": 10.2,
+      "previous_close": 10,
+      "day_return": 0.020000000000000018,
+      "quote_date": "2025-02-19",
+      "previous_date": "2025-02-18",
+      "status": "已核验",
+      "source": "人工构造的虚构数据",
+      "source_url": null,
+      "return_basis": null,
+      "prior_session_close": null
+    },
+    {
+      "code": "DEMO-B",
+      "name": "示例乙号",
+      "industry": "样本工业",
+      "kind": "股票",
+      "roles": [
+        "核心",
+        "持仓"
+      ],
+      "target_weight": 0.225,
+      "actual_weight": 0.19383697813121273,
+      "market_value_yuan": 1950,
+      "close": 19.8,
+      "previous_close": 20,
+      "day_return": -0.010000000000000009,
+      "quote_date": "2025-02-19",
+      "previous_date": "2025-02-18",
+      "status": "已核验",
+      "source": "人工构造的虚构数据",
+      "source_url": null,
+      "return_basis": null,
+      "prior_session_close": null
+    },
+    {
+      "code": "DEMO-F",
+      "name": "示例组合 ETF",
+      "industry": "样本基金",
+      "kind": "ETF",
+      "roles": [
+        "核心",
+        "持仓"
+      ],
+      "target_weight": 0.135,
+      "actual_weight": 0.10238568588469185,
+      "market_value_yuan": 1030,
+      "close": 1.005,
+      "previous_close": 1,
+      "day_return": 0.004999999999999893,
+      "quote_date": "2025-02-19",
+      "previous_date": "2025-02-18",
+      "status": "已核验",
+      "source": "人工构造的虚构数据",
+      "source_url": null,
+      "return_basis": null,
+      "prior_session_close": null
+    },
+    {
+      "code": "DEMO-X",
+      "name": "示例存量持仓",
+      "industry": "行业待核验",
+      "kind": "股票",
+      "roles": [
+        "持仓"
+      ],
+      "target_weight": 0,
+      "actual_weight": 0.007952286282306162,
+      "market_value_yuan": 80,
+      "close": null,
+      "previous_close": null,
+      "day_return": null,
+      "quote_date": null,
+      "previous_date": null,
+      "status": "缺行情",
+      "source": null,
+      "source_url": null,
+      "return_basis": null,
+      "prior_session_close": null
+    }
+  ],
+  "groups": [
+    {
+      "name": "样本工业",
+      "count": 2,
+      "available": 2,
+      "target_weight": 0.495,
+      "contribution": 0.0031500000000000035,
+      "day_return": 0.006363636363636371,
+      "benchmark_return": 0.004999999999999893,
+      "benchmark_name": "虚构工业指数",
+      "benchmark_proxy": false,
+      "excess_return": 0.0013636363636364774
+    },
+    {
+      "name": "样本卫星",
+      "count": 1,
+      "available": 1,
+      "target_weight": 0.05,
+      "contribution": 0.0010000000000000009,
+      "day_return": 0.020000000000000018,
+      "benchmark_return": null,
+      "benchmark_name": null,
+      "benchmark_proxy": null,
+      "excess_return": null
+    },
+    {
+      "name": "样本基金",
+      "count": 1,
+      "available": 1,
+      "target_weight": 0.135,
+      "contribution": 0.0006749999999999856,
+      "day_return": 0.004999999999999893,
+      "benchmark_return": 0.0040000000000000036,
+      "benchmark_name": "虚构基金指数",
+      "benchmark_proxy": true,
+      "excess_return": 0.0009999999999998899
+    }
+  ],
+  "benchmarks": [
+    {
+      "industry": "样本工业",
+      "name": "虚构工业指数",
+      "code": "DEMO-I",
+      "basis": "虚构指数点位",
+      "proxy": false,
+      "close": 100.5,
+      "previous_close": 100,
+      "day_return": 0.004999999999999893,
+      "quote_date": "2025-02-19",
+      "previous_date": "2025-02-18",
+      "status": "已核验",
+      "source": "人工构造的虚构数据",
+      "source_url": null,
+      "return_basis": "虚构指数点位",
+      "prior_session_close": null
+    },
+    {
+      "industry": "样本基金",
+      "name": "虚构基金指数",
+      "code": "DEMO-J",
+      "basis": "虚构代理指数",
+      "proxy": true,
+      "close": 100.4,
+      "previous_close": 100,
+      "day_return": 0.0040000000000000036,
+      "quote_date": "2025-02-19",
+      "previous_date": "2025-02-18",
+      "status": "已核验",
+      "source": "人工构造的虚构数据",
+      "source_url": null,
+      "return_basis": "虚构代理指数",
+      "prior_session_close": null
+    }
+  ],
+  "warnings": [
+    "行情覆盖 3/4 只，缺价标的保留在名单中。"
+  ],
+  "dataset_mode": "demo"
+}

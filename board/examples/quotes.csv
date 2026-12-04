@@ -1,0 +1,3 @@
+code,day,previous_day,close,prev_close,source,prior_session_close
+EXAMPLE-A,2025-02-19,2025-02-18,10.20,10.00,人工虚构的示例行情,10.00
+EXAMPLE-F,2025-02-19,2025-02-18,0.990,1.000,人工虚构的示例行情,1.000

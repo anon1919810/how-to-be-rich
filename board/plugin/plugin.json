@@ -1,0 +1,28 @@
+{
+  "name": "strategy-board",
+  "version": "1.0.0",
+  "description": "读取本机收盘行情、策略行业和模拟账户表现。",
+  "author": {
+    "name": "how to be rich"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "策略看盘",
+        "shortDescription": "个股、行业与模拟账户收盘涨跌",
+        "category": "Productivity",
+        "developerName": "how to be rich",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "看看策略看盘",
+          "打开策略看盘"
+        ],
+        "logo": "./assets/board.png",
+        "composerIcon": "./assets/board.png",
+        "brandColor": "#102932"
+      }
+    }
+  }
+}
